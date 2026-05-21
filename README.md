@@ -1,5 +1,5 @@
 ## Hi, I'm Diya Payal
-
+ Portfolio- npx plugins add vercel/vercel-plugin
  BTech Student (AI & ML)
  Passionate about Coding, AI, and Building Cool Projects
  Currently learning Python, Machine Learning & DSA
